@@ -1,16 +1,121 @@
-## Hi there 👋
-
 <!--
-**SergioMedinaH/SergioMedinaH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Credits and references used in this README:
 
-Here are some ideas to get you started:
+1) Layout ideas and section inspiration:
+   https://github.com/abhisheknaiidu/awesome-github-profile-readme?tab=readme-ov-file#descriptive-
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+2) Skill icons (SVG badges):
+   https://github.com/tandpfun/skill-icons?tab=readme-ov-file#icons-list
+
+3) GitHub stats card:
+   https://github.com/anuraghazra/github-readme-stats
 -->
+
+
+
+<!-- Optional: add your logo file to this repo and update the path below -->
+
+<p align="center">
+  <img src="assets/sergio-medina-ai-automation-systems-logo.png" width="160" alt="Sergio Medina - AI Automation Systems" />
+</p>
+
+# 👋 Hi, I'm Sergio Medina
+
+**`AI Solutions and Automation Freelancer`**
+
+Data Science and Artificial Intelligence student at **Universidad Politecnica de Madrid (UPM)**, building AI and software systems that drive measurable business outcomes.
+
+## About Me
+
+* Founder of a freelance consultancy focused on **AI and automation systems** (Jul 2025 - Present, Remote).
+* Built a flagship service: **Deep Personalization Cold Outreach System** (data collection, research, hyper-personalized generation, scaled messaging).
+* Delivered an estimated **x10 to x20 ROI** within the first 30 days for a digital growth agency via automated opportunity generation.
+* Academic background: **BSc Data Science and AI (UPM, Sep 2023 - Present)** with **Honors in Databases I**.
+* IB Diploma: **42/45** (Math AA HL 7/7, Physics HL 7/7, Chemistry SL 7/7).
+
+## Skill stack
+
+[![My Skills](https://skillicons.dev/icons?i=python,pytorch,tensorflow,js,ts,nodejs,react,nextjs,tailwind,vite,docker,kubernetes,aws,gcp,firebase,vercel,supabase,postgres,mongodb,redis,prisma,git,github,figma\&theme=light)](https://skillicons.dev)
+**Also comfortable with**: LangGraph, BullMQ, Apify, Stripe, Sanity, REST APIs, GitHub Actions, CI/CD, VPC and IAM, outreach tooling and sequencing.
+
+---
+
+## Featured projects
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://cv.sergio-medina.com">
+        <img src="https://placehold.co/800x400/png?text=Deep+Personalization+Cold+Outreach+System"
+             alt="Deep Personalization Cold Outreach System"
+             style="width:100%; height:200px; object-fit:cover;"/>
+      </a>
+      <br/>
+      <b>Deep Personalization Cold Outreach System</b><br/>
+      <sub>End-to-end automation: lead research, enrichment, personalized generation, and scaled messaging to boost replies and opportunities.</sub><br/>
+      🔗 <a href="https://cv.sergio-medina.com">Overview</a>
+      <br/>
+      <sub>Tags: AI Automation, Outreach, APIs, Workflows</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://cv.sergio-medina.com">
+        <img src="https://placehold.co/800x400/png?text=Cold+Email+Outreach+Tool+SaaS"
+             alt="Cold Email Outreach Tool / SaaS"
+             style="width:100%; height:200px; object-fit:cover;"/>
+      </a>
+      <br/>
+      <b>Cold Email Outreach Tool / SaaS (WIP)</b><br/>
+      <sub>Platform that automates outreach at scale with personalized sequencing and lead management.</sub><br/>
+      🔗 <a href="https://cv.sergio-medina.com">Overview</a>
+      <br/>
+      <sub>Tags: Next.js, Supabase, Docker, Lead Ops</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://cv.sergio-medina.com">
+        <img src="https://placehold.co/800x400/png?text=Metro+Route+Planner+A*"
+             alt="Full Stack Metro App (A* Algorithm)"
+             style="width:100%; height:200px; object-fit:cover;"/>
+      </a>
+      <br/>
+      <b>Full Stack Metro App (A* Algorithm)</b><br/>
+      <sub>Route planner that computes optimal paths between stations using A* with a clean UI and API layer.</sub><br/>
+      🔗 <a href="https://cv.sergio-medina.com">Overview</a>
+      <br/>
+      <sub>Tags: Python, Next.js, REST APIs, Algorithms</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Stats
+
+<!-- Replace YOUR_GITHUB_USERNAME with your GitHub username -->
+
+![Sergio's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=gruvbox)
+
+---
+
+## Certifications
+
+* **Cambridge English: B2 First (FCE)** (Sep 27, 2025)
+
+---
+
+## Links
+
+* **Website**: [https://sergio-medina.com](https://sergio-medina.com)
+* **CV / Portfolio**: [https://cv.sergio-medina.com](https://cv.sergio-medina.com)
+* **Contact**: mailto:hello@sergio-medina.com
+
+<a href="https://www.linkedin.com/" target="blank">
+  <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
+</a>
+<a href="https://www.instagram.com/" target="blank">
+  <img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" />
+</a>
+
+<!-- Optional: keep it clean, or replace with a pinned repo grid -->
+
+<!-- Optional: fun GIF. Consider replacing with contribution streak or removing for a tighter, more professional finish. -->
+![image](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdXh2ZzdlYWZndHl2dWcyb2RveHlpYzhsand5YmRmaHRwdXhlcGZhZyZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/l3q2wJsC23ikJg9xe/giphy.gif)
