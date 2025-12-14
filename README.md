@@ -36,6 +36,7 @@ Data Science and Artificial Intelligence student at **Universidad Politecnica de
 ## Skill stack
 
 [![My Skills](https://skillicons.dev/icons?i=python,pytorch,tensorflow,js,ts,nodejs,react,nextjs,tailwind,vite,docker,kubernetes,aws,gcp,firebase,vercel,supabase,postgres,mongodb,redis,prisma,git,github,figma\&theme=light)](https://cv.sergio-medina.com)
+
 **I also use**: LangGraph, BullMQ, Apify, Stripe, Sanity, REST APIs, GitHub Actions, CI/CD, VPC and IAM, outreach tooling and sequencing.
 
 ---
