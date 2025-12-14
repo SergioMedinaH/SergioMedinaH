@@ -72,7 +72,7 @@ Data Science and Artificial Intelligence student at **Universidad Politecnica de
     </td>
     <td align="center" width="33%">
       <a href="https://cv.sergio-medina.com">
-        <img src="https://placehold.co/800x400/png?text=Metro+Route+Planner+A*"
+        <img src="https://cv.sergio-medina.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fnnxllpaz%2Fdevelop%2F269e8520740dda6713f59b9d84b3cf3dead43e3e-1918x961.webp%3Frect%3D238%2C0%2C1442%2C961%26w%3D600%26h%3D400&w=640&q=75"
              alt="Full Stack Metro App (A* Algorithm)"
              style="width:100%; height:200px; object-fit:cover;"/>
       </a>
