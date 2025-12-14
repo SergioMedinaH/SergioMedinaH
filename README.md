@@ -92,7 +92,7 @@ Data Science and Artificial Intelligence student at **Universidad Politecnica de
 
 <!-- Replace YOUR_GITHUB_USERNAME with your GitHub username -->
 
-![Sergio's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=gruvbox)
+![Sergio's GitHub stats](https://github-readme-stats.vercel.app/api?username=SergioMedinaH\&\&show_icons=true\&theme=gruvbox)
 
 ---
 
