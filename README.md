@@ -90,10 +90,10 @@ Data Science and Artificial Intelligence student at **Universidad Politecnica de
 
 ## Stats
 
-<!-- Replace YOUR_GITHUB_USERNAME with your GitHub username -->
-
-![Sergio's GitHub stats](https://github-readme-stats.vercel.app/api?username=SergioMedinaH\&\&show_icons=true\&theme=gruvbox)
-
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs?username=SergioMedinaH&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
+</p>
+   
 ---
 
 ## Certifications
@@ -104,9 +104,9 @@ Data Science and Artificial Intelligence student at **Universidad Politecnica de
 
 ## Links
 
-* **Website**: [https://sergio-medina.com](https://sergio-medina.com)
+* **Freelancing Website**: [https://sergio-medina.com](https://sergio-medina.com)
 * **CV / Portfolio**: [https://cv.sergio-medina.com](https://cv.sergio-medina.com)
-* **Contact**: mailto:hello@sergio-medina.com
+* **Contact**: [sergio@sergio-medina.com](mailto:sergio@sergio-medina.com)
 
 <a href="https://www.linkedin.com/" target="blank">
   <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
