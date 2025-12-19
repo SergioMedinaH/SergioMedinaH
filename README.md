@@ -20,7 +20,7 @@ Credits and references used in this README:
 </p>
  -->
 
-# 👋 Hi, I'm Sergio Medina
+# 👋 Hi, I'm Sergio Medina!!
 
 **`AI Engineer & Full-Stack Developer`**
 
