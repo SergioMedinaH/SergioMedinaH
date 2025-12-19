@@ -14,14 +14,15 @@ Credits and references used in this README:
 
 
 <!-- Optional: add your logo file to this repo and update the path below -->
-
+<!-- 
 <p align="center">
   <img src="assets/sergio-medina-ai-automation-systems-logo.png" width="160" alt="Sergio Medina - AI Automation Systems" />
 </p>
+ -->
 
 # 👋 Hi, I'm Sergio Medina
 
-**`AI Solutions and Automation Freelancer`**
+**`AI Engineer & Full-Stack Developer`**
 
 Data Science and Artificial Intelligence student at **Universidad Politecnica de Madrid (UPM)**, building AI and software systems that drive measurable business outcomes.
 
