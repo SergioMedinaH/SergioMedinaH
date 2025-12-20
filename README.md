@@ -147,6 +147,23 @@ Outside of work, you’ll usually find me with a guitar in my hands, at the gym,
       <sub>Tags: Next.js, Tailwind CSS, React, Vercel</sub>
     </td>
   </tr>
+   <tr>
+    <td align="center" width="33%">
+      <a href="https://cv.sergio-medina.com">
+        <img src="https://cv.sergio-medina.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fnnxllpaz%2Fdevelop%2F7c6c431db4517b55c4a570c855a7bca3bd7fcca0-1900x911.webp%3Frect%3D267%2C0%2C1367%2C911%26w%3D600%26h%3D400&w=640&q=75"
+             alt="Dark SaaS Landing Page"
+             style="width:100%; height:200px; object-fit:cover;"/>
+      </a>
+      <br/>
+      <b>Dark SaaS Landing Page</b><br/>
+      <sub>Dark SaaS Landing Page built with Next.js & TailwindCSS.</sub><br/>
+🔗 <a href="https://dark-landing-page-amber.vercel.app/">Live</a>
+&nbsp;•&nbsp;
+💻 <a href="https://github.com/SergioMedinaH/dark-landing-page">GitHub</a>
+      <br/>
+      <sub>Tags: Vercel, Next.js, React, Tailwind CSS</sub>
+    </td>
+  </tr>
 </table>
 
 ---
