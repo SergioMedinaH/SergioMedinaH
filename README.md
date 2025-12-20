@@ -29,7 +29,7 @@ AI Engineer and Full-Stack Developer building practical, innovative solutions wi
 <p align="center">
   <a href="https://cv.sergio-medina.com">CV</a> ·
   <a href="https://www.linkedin.com/in/sergiomedinah/">LinkedIn</a> ·
-  <a href="https://sergio-medina.com">Website</a> ·
+  <a href="https://sergio-medina.com">Freelancing Website</a> ·
   <a href="mailto:sergio@sergio-medina.com">sergio@sergio-medina.com</a>
 </p>
 
