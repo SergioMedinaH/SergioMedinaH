@@ -98,6 +98,48 @@ Outside of work, you’ll usually find me with a guitar in my hands, at the gym,
       <sub>Tags: React, Tailwind CSS</sub>
     </td>
   </tr>
+   <tr>
+    <td align="center" width="33%">
+      <a href="https://cv.sergio-medina.com">
+        <img src="https://cv.sergio-medina.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fnnxllpaz%2Fdevelop%2Ffb2b2781c78f8ddc2c109f551c6bae39d712bc97-1902x913.webp%3Frect%3D266%2C0%2C1370%2C913%26w%3D600%26h%3D400&w=640&q=75"
+             alt="Cold Email Outreach Tool / SaaS"
+             style="width:100%; height:200px; object-fit:cover;"/>
+      </a>
+      <br/>
+      <b>Cold Email Outreach Tool / SaaS (WIP)</b><br/>
+      <sub>Platform that automates outreach at scale with personalized sequencing and lead management.</sub><br/>
+      🔗 <a href="https://cv.sergio-medina.com">Overview</a>
+      <br/>
+      <sub>Tags: Next.js, Supabase, Docker, Lead Ops</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://cv.sergio-medina.com">
+        <img src="https://cv.sergio-medina.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fnnxllpaz%2Fdevelop%2F269e8520740dda6713f59b9d84b3cf3dead43e3e-1918x961.webp%3Frect%3D238%2C0%2C1442%2C961%26w%3D600%26h%3D400&w=640&q=75"
+             alt="Full Stack Metro App (A* Algorithm)"
+             style="width:100%; height:200px; object-fit:cover;"/>
+      </a>
+      <br/>
+      <b>Full Stack Metro App (A* Algorithm)</b><br/>
+      <sub>Route planner that computes optimal paths between stations using A* with a clean UI and API layer.</sub><br/>
+      🔗 <a href="https://cv.sergio-medina.com">Overview</a>
+      <br/>
+      <sub>Tags: Python, Next.js, REST APIs, Algorithms</sub>
+    </td>
+     <td align="center" width="33%">
+      <a href="https://cv.sergio-medina.com">
+        <img src="https://cv.sergio-medina.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fnnxllpaz%2Fdevelop%2Fa38381ff39cfc16afb81a7dc9a9f03438c99882b-1905x1080.webp%3Frect%3D143%2C0%2C1620%2C1080%26w%3D600%26h%3D400&w=640&q=75"
+             alt="Brainwave - Modern Website"
+             style="width:100%; height:200px; object-fit:cover;"/>
+      </a>
+      <br/>
+      <b>Brainwave - Modern Website</b><br/>
+      <sub>Modern responsive website built with React & Tailwind CSS.</sub><br/>
+      🔗 <a href="https://brainwave-nine-kappa.vercel.app/">Live</a>
+      🔗 <a href="https://https://github.com/SergioMedinaH/brainwave">GitHub</a>
+      <br/>
+      <sub>Tags: React, Tailwind CSS</sub>
+    </td>
+  </tr>
 </table>
 
 ---
