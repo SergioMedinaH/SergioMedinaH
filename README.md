@@ -150,7 +150,7 @@ Outside of work, you’ll usually find me with a guitar in my hands, at the gym,
    <tr>
     <td align="center" width="33%">
       <a href="https://cv.sergio-medina.com">
-        <img src="https://cv.sergio-medina.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fnnxllpaz%2Fdevelop%2F7c6c431db4517b55c4a570c855a7bca3bd7fcca0-1900x911.webp%3Frect%3D267%2C0%2C1367%2C911%26w%3D600%26h%3D400&w=640&q=75"
+        <img src="https://cv.sergio-medina.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fnnxllpaz%2Fdevelop%2Fa38381ff39cfc16afb81a7dc9a9f03438c99882b-1905x1080.webp%3Frect%3D143%2C0%2C1620%2C1080%26w%3D600%26h%3D400&w=640&q=75"
              alt="Dark SaaS Landing Page"
              style="width:100%; height:200px; object-fit:cover;"/>
       </a>
