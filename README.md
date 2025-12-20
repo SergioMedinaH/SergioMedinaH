@@ -129,22 +129,22 @@ Outside of work, you’ll usually find me with a guitar in my hands, at the gym,
 &nbsp;•&nbsp;
 💻 <a href="https://github.com/SergioMedinaH/zentry">GitHub</a>
       <br/>
-      <sub>Tags: Python, Next.js, REST APIs, Algorithms</sub>
+      <sub>Tags: React, Tailwind CSS, Vite, Vercel</sub>
     </td>
      <td align="center" width="33%">
       <a href="https://cv.sergio-medina.com">
-        <img src="https://cv.sergio-medina.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fnnxllpaz%2Fdevelop%2Fa38381ff39cfc16afb81a7dc9a9f03438c99882b-1905x1080.webp%3Frect%3D143%2C0%2C1620%2C1080%26w%3D600%26h%3D400&w=640&q=75"
-             alt="Brainwave - Modern Website"
+        <img src="https://cv.sergio-medina.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fnnxllpaz%2Fdevelop%2Fadc455828e80d352cfbb819f73175c4ca0652e2c-1905x1080.webp%3Frect%3D143%2C0%2C1620%2C1080%26w%3D600%26h%3D400&w=640&q=75"
+             alt="Light SaaS Landing Page"
              style="width:100%; height:200px; object-fit:cover;"/>
       </a>
       <br/>
-      <b>Brainwave - Modern Website</b><br/>
-      <sub>Modern responsive website built with React & Tailwind CSS.</sub><br/>
-🔗 <a href="https://iphone-tan.vercel.app/">Live</a>
+      <b>Light SaaS Landing Page</b><br/>
+      <sub>Modern SaaS landing page built with Next.js and Tailwind CSS.</sub><br/>
+🔗 <a href="https://light-landing-page-nu.vercel.app/">Live</a>
 &nbsp;•&nbsp;
-💻 <a href="https://github.com/SergioMedinaH/iphone">GitHub</a>
+💻 <a href="https://github.com/SergioMedinaH/light-landing-page">GitHub</a>
       <br/>
-      <sub>Tags: React, Tailwind CSS</sub>
+      <sub>Tags: Next.js, Tailwind CSS, React, Vercel</sub>
     </td>
   </tr>
 </table>
