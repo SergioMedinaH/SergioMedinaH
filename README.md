@@ -59,20 +59,7 @@ Outside of work, you’ll usually find me with a guitar in my hands, at the gym,
   <tr>
     <td align="center" width="33%">
       <a href="https://cv.sergio-medina.com">
-        <img src="https://placehold.co/800x400/png?text=Deep+Personalization+Cold+Outreach+System"
-             alt="Deep Personalization Cold Outreach System"
-             style="width:100%; height:200px; object-fit:cover;"/>
-      </a>
-      <br/>
-      <b>Deep Personalization Cold Outreach System</b><br/>
-      <sub>End-to-end automation: lead research, enrichment, personalized generation, and scaled messaging to boost replies and opportunities.</sub><br/>
-      🔗 <a href="https://cv.sergio-medina.com">Overview</a>
-      <br/>
-      <sub>Tags: AI Automation, Outreach, APIs, Workflows</sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://cv.sergio-medina.com">
-        <img src="https://placehold.co/800x400/png?text=Cold+Email+Outreach+Tool+SaaS"
+        <img src="https://cv.sergio-medina.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fnnxllpaz%2Fdevelop%2F7c6c431db4517b55c4a570c855a7bca3bd7fcca0-1900x911.webp%3Frect%3D267%2C0%2C1367%2C911%26w%3D600%26h%3D400&w=640&q=75"
              alt="Cold Email Outreach Tool / SaaS"
              style="width:100%; height:200px; object-fit:cover;"/>
       </a>
@@ -95,6 +82,20 @@ Outside of work, you’ll usually find me with a guitar in my hands, at the gym,
       🔗 <a href="https://cv.sergio-medina.com">Overview</a>
       <br/>
       <sub>Tags: Python, Next.js, REST APIs, Algorithms</sub>
+    </td>
+     <td align="center" width="33%">
+      <a href="https://cv.sergio-medina.com">
+        <img src="https://cv.sergio-medina.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fnnxllpaz%2Fdevelop%2Fa38381ff39cfc16afb81a7dc9a9f03438c99882b-1905x1080.webp%3Frect%3D143%2C0%2C1620%2C1080%26w%3D600%26h%3D400&w=640&q=75)"
+             alt="Brainwave - Modern Website"
+             style="width:100%; height:200px; object-fit:cover;"/>
+      </a>
+      <br/>
+      <b>Brainwave - Modern Website</b><br/>
+      <sub>Modern responsive website built with React & Tailwind CSS.</sub><br/>
+      🔗 <a href="https://brainwave-nine-kappa.vercel.app/">Live</a>
+      🔗 <a href="https://https://github.com/SergioMedinaH/brainwave">GitHub</a>
+      <br/>
+      <sub>Tags: React, Tailwind CSS</sub>
     </td>
   </tr>
 </table>
