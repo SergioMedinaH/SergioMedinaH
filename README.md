@@ -66,7 +66,6 @@ Outside of work, you’ll usually find me with a guitar in my hands, at the gym,
       <br/>
       <b>Cold Email Outreach Tool / SaaS (WIP)</b><br/>
       <sub>Platform that automates outreach at scale with personalized sequencing and lead management.</sub><br/>
-      🔗 <a href="https://cv.sergio-medina.com">Overview</a>
       <br/>
       <sub>Tags: Next.js, Supabase, Docker, Lead Ops</sub>
     </td>
@@ -79,7 +78,9 @@ Outside of work, you’ll usually find me with a guitar in my hands, at the gym,
       <br/>
       <b>Full Stack Metro App (A* Algorithm)</b><br/>
       <sub>Route planner that computes optimal paths between stations using A* with a clean UI and API layer.</sub><br/>
-      🔗 <a href="https://cv.sergio-medina.com">Overview</a>
+      🔗 <a href="https://appmetro.vercel.app/">Live</a>
+&nbsp;•&nbsp;
+💻 <a href="https://github.com/SergioMedinaH/python-metro-frontend">GitHub</a>
       <br/>
       <sub>Tags: Python, Next.js, REST APIs, Algorithms</sub>
     </td>
@@ -91,9 +92,10 @@ Outside of work, you’ll usually find me with a guitar in my hands, at the gym,
       </a>
       <br/>
       <b>Brainwave - Modern Website</b><br/>
-      <sub>Modern responsive website built with React & Tailwind CSS.</sub><br/>
-      🔗 <a href="https://brainwave-nine-kappa.vercel.app/">Live</a>
-      🔗 <a href="https://https://github.com/SergioMedinaH/brainwave">GitHub</a>
+      <sub>Modern responsive website built with React & Tailwind CSS.</sub><br/>   
+🔗 <a href="https://brainwave-nine-kappa.vercel.app/">Live</a>
+&nbsp;•&nbsp;
+💻 <a href="https://github.com/SergioMedinaH/brainwave">GitHub</a>
       <br/>
       <sub>Tags: React, Tailwind CSS</sub>
     </td>
