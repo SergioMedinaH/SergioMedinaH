@@ -57,7 +57,7 @@ Outside of work, you’ll usually find me with a guitar in my hands, at the gym,
 
 <table>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" width="33%" height="100px">
       <a href="https://cv.sergio-medina.com">
         <img src="https://cv.sergio-medina.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fnnxllpaz%2Fdevelop%2Ffb2b2781c78f8ddc2c109f551c6bae39d712bc97-1902x913.webp%3Frect%3D266%2C0%2C1370%2C913%26w%3D600%26h%3D400&w=640&q=75"
              alt="Cold Email Outreach Tool / SaaS"
@@ -77,7 +77,7 @@ Outside of work, you’ll usually find me with a guitar in my hands, at the gym,
       </a>
       <br/>
       <b>Full Stack Metro App (A* Algorithm)</b><br/>
-      <sub>Route planner that computes optimal paths between stations using A* with a clean UI and API layer.</sub><br/>
+      <sub>Developed a metro route planner that calculates optimal paths between stations using the A* algorithm.</sub><br/>
       🔗 <a href="https://appmetro.vercel.app/">Live</a>
 &nbsp;•&nbsp;
 💻 <a href="https://github.com/SergioMedinaH/python-metro-frontend">GitHub</a>
