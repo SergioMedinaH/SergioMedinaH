@@ -20,19 +20,30 @@ Credits and references used in this README:
 </p>
  -->
 
-# 👋 Hi, I'm Sergio Medina!!
+# 👋 Hi, I'm Sergio Medina!
 
 **`AI Engineer & Full-Stack Developer`**
 
-Data Science and Artificial Intelligence student at **Universidad Politecnica de Madrid (UPM)**, building AI and software systems that drive measurable business outcomes.
+AI Engineer and Full-Stack Developer building practical, innovative solutions with AI, automation, and modern web technologies. Based in **Madrid, Spain** and open to work.
+
+<p align="center">
+  <a href="https://cv.sergio-medina.com">CV</a> ·
+  <a href="https://www.linkedin.com/in/sergiomedinah/">LinkedIn</a> ·
+  <a href="https://sergio-medina.com">Website</a> ·
+  <a href="mailto:sergio@sergio-medina.com">sergio@sergio-medina.com</a>
+</p>
+
 
 ## About Me
 
-* Founder of a freelance consultancy focused on **AI and automation systems** (Jul 2025 - Present, Remote).
-* Built a flagship service: **Deep Personalization Cold Outreach System** (data collection, research, hyper-personalized generation, scaled messaging).
-* Delivered an estimated **x10 to x20 ROI** within the first 30 days for a digital growth agency via automated opportunity generation.
-* Academic background: **BSc Data Science and AI (UPM, Sep 2023 - Present)** with **Honors in Databases I**.
-* IB Diploma: **42/45** (Math AA HL 7/7, Physics HL 7/7, Chemistry SL 7/7).
+I’m a developer focused on building practical systems that combine automation, artificial intelligence, and modern full-stack technologies. I help businesses grow faster by turning time-consuming processes into streamlined systems, with a clear focus on measurable results.
+
+**My Approach:** My work is driven by real business outcomes: increasing revenue, reducing operational costs, and freeing up teams to focus on what matters. I prioritize clean, maintainable code and scalable architecture, and I like to ship in tight feedback loops so solutions improve quickly in the real world.
+
+**What I Do:** I specialize in full-stack development with React, Next.js, Node.js, and cloud platforms like AWS and Vercel. Recently, I’ve been focused on integrating AI into business operations, especially in outreach and sales automation. One example is an AI-powered deep personalization cold outreach system I built for a digital growth agency, which generated over **€20,000** in new sales opportunities in under **30 days** by automating lead research, personalized messaging, and follow-ups to deliver a recurring pipeline of clients.
+
+Outside of work, you’ll usually find me with a guitar in my hands, at the gym, or diving into whatever I’m curious about next.
+
 
 ## Skill stack
 
@@ -110,11 +121,8 @@ Data Science and Artificial Intelligence student at **Universidad Politecnica de
 * **CV / Portfolio**: [https://cv.sergio-medina.com](https://cv.sergio-medina.com)
 * **Contact**: [sergio@sergio-medina.com](mailto:sergio@sergio-medina.com)
 
-<a href="https://www.linkedin.com/" target="blank">
+<a href="https://www.linkedin.com/in/sergiomedinah/" target="blank">
   <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
-</a>
-<a href="https://www.instagram.com/" target="blank">
-  <img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" />
 </a>
 
 <!-- Optional: keep it clean, or replace with a pinned repo grid -->
